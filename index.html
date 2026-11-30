@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f">
+<title>Brago phone hwehwɛ</title>
+<style>
+:root{--bg:#07111f;--panel:#101e32;--panel2:#142640;--line:#263b56;--blue:#438dff;--cyan:#5bd6e8;--muted:#9aabc1;--white:#f3f7ff;--green:#36d399;--orange:#ffb454;--red:#ff6b78}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#183a61 0,transparent 34%),var(--bg);color:var(--white);font:15px system-ui,-apple-system,Segoe UI,Arial,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;min-height:100vh;padding-bottom:92px}
+header{padding:22px 18px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#58b7ff,#1746b3);display:grid;place-items:center;font-size:25px;box-shadow:0 8px 22px #1454a655}.brand strong{font-size:18px;letter-spacing:1px}.brand small{display:block;color:#8dbaff;font-size:9px;letter-spacing:2px;margin-top:3px}.status{font-size:11px;color:#6ee7b7;border:1px solid #25634f;padding:7px 10px;border-radius:30px;background:#103529}
+main{padding:0 14px}.welcome{padding:20px;border:1px solid #244b70;border-radius:20px;background:linear-gradient(115deg,#102d53,#101c30);margin:5px 0 16px;position:relative;overflow:hidden}.welcome:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#3478f622;right:-55px;top:-75px}.eyebrow{color:#83baff;font-size:10px;letter-spacing:2px;font-weight:800}.welcome h1{font-size:25px;line-height:1.18;margin:9px 0}.welcome p{color:#b7c7db;line-height:1.5;margin:0;max-width:420px;font-size:13px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.section-title{font-size:15px;margin:20px 2px 11px;font-weight:750}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{background:linear-gradient(160deg,#142640,#0e1b2d);border:1px solid var(--line);border-radius:17px;padding:15px;min-width:0}.metric{font-size:25px;font-weight:800;margin-top:8px}.muted{color:var(--muted);font-size:12px}.mini-icon{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:#1b3d65;font-size:18px}.device{display:flex;align-items:center;gap:13px}.phone{width:48px;height:65px;border:2px solid #83a9d5;border-radius:10px;background:linear-gradient(145deg,#233e5e,#0a1422);display:grid;place-items:center;font-size:22px;flex-shrink:0}.device h3{font-size:14px;margin:0 0 4px}.pill{display:inline-block;border-radius:30px;padding:5px 8px;font-size:10px;font-weight:700;background:#173b34;color:#72e6b8}.pill.blue{background:#17365d;color:#91c5ff}.pill.orange{background:#4a321b;color:#ffc27c}
+.btn{border:0;border-radius:12px;padding:12px 15px;font-weight:750;color:white;background:linear-gradient(135deg,#438dff,#2460d1);box-shadow:0 6px 18px #2164c533}.btn.secondary{background:#1a304b;border:1px solid #365273;box-shadow:none}.btn.danger{background:#4b202c;border:1px solid #813a4b;box-shadow:none}.btn.full{width:100%;margin-top:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.map{height:205px;border:1px solid #35516e;border-radius:17px;overflow:hidden;position:relative;background-color:#12243a;background-image:linear-gradient(30deg,transparent 47%,#29435c 48%,#29435c 50%,transparent 51%),linear-gradient(120deg,transparent 47%,#29435c 48%,#29435c 50%,transparent 51%),linear-gradient(#1b3048 1px,transparent 1px),linear-gradient(90deg,#1b3048 1px,transparent 1px);background-size:120px 100px,150px 130px,35px 35px,35px 35px}.road{position:absolute;height:12px;background:#344f6c;transform:rotate(-22deg);width:120%;top:48%;left:-10%;border:2px solid #48647e}.road.two{transform:rotate(48deg);top:35%;background:#2a455f}.pin{position:absolute;left:58%;top:39%;font-size:27px;filter:drop-shadow(0 3px 5px #000)}.map-label{position:absolute;bottom:10px;left:10px;background:#07111fe8;padding:7px 10px;border-radius:9px;font-size:10px;color:#c5d8ed}.nav{position:fixed;bottom:0;left:0;right:0;background:#091525f2;backdrop-filter:blur(16px);border-top:1px solid #263b56;display:flex;justify-content:center;z-index:5;padding:8px 5px calc(8px + env(safe-area-inset-bottom))}.nav-inner{width:min(760px,100%);display:grid;grid-template-columns:repeat(5,1fr);gap:3px}.nav button{background:none;border:0;color:#8fa4bd;padding:7px 2px;border-radius:11px;font-size:10px}.nav button span{display:block;font-size:19px;margin-bottom:3px}.nav button.active{color:#8fc2ff;background:#173354}.page{display:none}.page.active{display:block}.field{margin:12px 0}.field label{display:block;color:#a9bdd4;font-size:12px;margin-bottom:6px}.field input{width:100%;background:#091626;border:1px solid #34506e;color:white;border-radius:11px;padding:12px;outline:none}.field input:focus{border-color:#438dff}.statline{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #263b56;font-size:12px}.statline:last-child{border:0}.value{color:#dceaff;text-align:right;overflow-wrap:anywhere}.contact-card{padding:10px 0;border-bottom:1px solid #263b56}.contact-card:last-child{border:0}.notice{border:1px solid #59472d;background:#2a2419;color:#f7cb8c;border-radius:13px;padding:12px;font-size:12px;line-height:1.5;margin-top:13px}.list-item{padding:13px 0;border-bottom:1px solid #263b56;display:flex;gap:11px;align-items:flex-start}.list-item:last-child{border:0}.list-item b{font-size:13px}.list-item p{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.45}.hidden{display:none!important}.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#e7f2ff;color:#10223a;padding:11px 16px;border-radius:12px;font-weight:700;font-size:12px;z-index:10;box-shadow:0 8px 30px #0008;display:none;max-width:90%;text-align:center}
+@media(min-width:600px){main{padding:0 20px}.welcome{padding:25px}.welcome h1{font-size:30px}.grid{gap:13px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><div class="logo">⌖</div><div><strong>Brago phone hwehwɛ</strong><small>FIND • PROTECT • RECOVER</small></div></div><div class="status" id="appStatus">● CONNECTING</div></header>
+<main>
+<section id="home" class="page active">
+<div class="welcome"><div class="eyebrow">YOUR DEVICE SAFETY HUB</div><h1>Stay connected.<br>Stay protected.</h1><p>Manage your devices, prepare for emergencies and keep your recovery information in one secure place.</p><div class="actions"><button class="btn" onclick="showPage('devices')">My devices&nbsp; →</button><button class="btn secondary" onclick="showPage('alerts')">View alerts</button></div></div>
+<div class="section-title">Your overview</div><div class="grid">
+<div class="card"><div class="mini-icon">📱</div><div class="metric" id="deviceCount">0</div><div class="muted">Registered devices</div></div>
+<div class="card"><div class="mini-icon">🛡️</div><div class="metric">Setup</div><div class="muted">Tracking setup status</div></div>
+</div>
+<div class="section-title">Main device</div><div class="card"><div class="device"><div class="phone">📱</div><div style="flex:1"><h3 id="homeDevice">Samsung Galaxy S22 Ultra</h3><div class="muted">Your primary device</div><div style="margin-top:7px"><span class="pill blue">Registered</span></div></div><span style="color:#6ee7b7">●</span></div><div class="actions"><button class="btn secondary" onclick="showPage('devices')">Device details</button><button class="btn secondary" onclick="showPage('map')">View map</button></div></div>
+<div class="section-title">Recovery location preview</div><div class="map"><div class="road"></div><div class="road two"></div><div class="pin">📍</div><div class="map-label">Illustrative map • Not live tracking</div></div>
+<div class="notice">Demo prototype: this app does not currently locate, ring, lock or erase a real phone. Those functions require device permissions and a secure backend connection.</div>
+</section>
+<section id="devices" class="page">
+<div class="section-title">My devices</div><div class="card"><div class="device"><div class="phone">📱</div><div style="flex:1"><h3 id="deviceName">Samsung Galaxy S22 Ultra</h3><div class="muted">Primary device • Android</div><div style="margin-top:7px"><span class="pill">Registered</span></div></div></div><div class="divider"></div><div class="list-item"><div>🔢</div><div><b>Device label</b><p id="deviceLabel">My Samsung phone</p></div></div><div class="list-item"><div>🧭</div><div><b>Find status</b><p>Demo only — live location is not connected</p></div></div><button class="btn full" onclick="showPage('register')">＋ Register another device</button></div>
+<div class="section-title">IMEI recovery details</div><div class="card">
+<div class="list-item"><div>🔢</div><div><b>IMEI number</b><p>Save your phone's 15-digit IMEI so you can provide it to your mobile network operator and the police if the phone is lost or stolen.</p></div></div>
+<div class="field"><label for="imeiInput">15-digit IMEI</label><input id="imeiInput" inputmode="numeric" maxlength="15" value="354214984280585" placeholder="Enter your phone's IMEI" autocomplete="off"></div>
+<div class="muted" id="imeiStatus" aria-live="polite">IMEI read from the Samsung retail box label. Compare with your purchase receipt before treating it as confirmed.</div>
+<div class="actions"><button class="btn" onclick="saveIMEI()">Save IMEI</button><button class="btn secondary" onclick="markMissing()">Mark phone missing</button></div>
+<div class="notice">Important: IMEI is an identification number, not a GPS tracker. Brago phone hwehwɛ cannot locate a switched-off or offline phone from its IMEI. A mobile network operator or law-enforcement agency may be able to use network records under applicable procedures. Ask your operator to block/blacklist the IMEI if the phone is stolen.</div>
+<button class="btn secondary full" onclick="makeIMEIReport()">Prepare IMEI recovery report</button>
+</div>
+<div class="section-title">Device status & protection</div><div class="card">
+<div class="statline"><span>Last battery reading</span><b class="value" id="batteryValue">Not available yet</b></div>
+<div class="statline"><span>Network connection</span><b class="value" id="networkValue">Checking…</b></div>
+<div class="statline"><span>Last status check</span><b class="value" id="statusChecked">Not checked</b></div>
+<button class="btn secondary full" onclick="refreshDeviceStatus()">Refresh device status</button>
+<div class="notice">Status readings are available only while this app is open on the phone and supported by the browser. They cannot report a switched-off phone's current battery or network state.</div>
+</div>
+<div class="section-title">Remote security actions</div><div class="card">
+<p class="muted">Prepare a security action for your missing phone.</p>
+<button class="btn danger full" onclick="requestRemoteLock()">Request remote lock</button>
+<button class="btn secondary full" onclick="openOfficialFinder()">Open official Android phone finder</button>
+<div class="notice">Remote locking is not performed by this web app. Use the official device-finding service or an enrolled Android Enterprise/device-management solution. Never rely on this demo button as proof that the phone is locked.</div>
+</div>
+<div class="section-title">SIM change protection</div><div class="card">
+<div class="field"><label for="simNote">SIM change / suspicious activity notes</label><input id="simNote" placeholder="e.g. SIM stopped working on 30 Nov"></div>
+<button class="btn secondary" onclick="saveSimNote()">Save SIM alert note</button>
+<div class="muted" id="simStatus" style="margin-top:10px">No SIM activity note saved.</div>
+<div class="notice">A normal browser app cannot read the SIM's IMSI or detect SIM replacement automatically. Automatic SIM-change alerts require a native Android companion app, permissions and a secure server.</div>
+</div>
+<div class="section-title">Device safety checklist</div><div class="card"><div class="list-item"><div>🔒</div><div><b>Enable screen lock</b><p>Use a strong PIN, password or biometric lock.</p></div></div><div class="list-item"><div>☁️</div><div><b>Turn on device backup</b><p>Back up important photos, contacts and files.</p></div></div><div class="list-item"><div>📍</div><div><b>Enable built-in device finding</b><p>Set up Google's Find Hub / manufacturer's device-finding service.</p></div></div></div>
+</section>
+<section id="map" class="page">
+<div class="section-title">Device location</div><div class="map" style="height:270px"><div class="road"></div><div class="road two"></div><div class="pin" style="font-size:34px">📍</div><div class="map-label">Sample location view • No GPS data connected</div></div>
+<div class="card" style="margin-top:13px"><b>Last-known location</b>
+<div class="statline"><span>Coordinates</span><b class="value" id="lastCoords">Not recorded</b></div>
+<div class="statline"><span>Recorded at</span><b class="value" id="lastLocationTime">Not recorded</b></div>
+<button class="btn full" onclick="captureLastLocation()">Save this phone’s current location</button>
+<div class="muted" id="locationPermission" style="margin-top:9px">Location is saved only after you grant permission.</div>
+<div class="notice">This captures the location of the phone running this app while it is online and open. It does not track another phone, and it cannot update while the phone is off or offline. Background tracking needs a native Android app with clear user consent and a backend.</div>
+</div>
+<div class="card" style="margin-top:13px">
+<b>Tracking session</b>
+<p class="muted">When this app is open on a registered phone and location permission is granted, Brago phone hwehwɛ can record location updates on that phone.</p>
+<div class="statline"><span>Tracking session</span><b class="value" id="trackingState">Stopped</b></div>
+<div class="statline"><span>Updates recorded</span><b class="value" id="locationCount">0</b></div>
+<div class="actions"><button class="btn" id="trackingButton" onclick="toggleTracking()">Start tracking on this phone</button><button class="btn secondary" onclick="exportLocationHistory()">Export history</button></div>
+<div class="notice">Important: this is on-device tracking only. It cannot remotely activate GPS on your already-missing S22 Ultra, and it cannot send updates to another phone until a secure cloud service is configured. Browser tracking may pause when the app is closed or suspended.</div>
+</div>
+<div class="card" style="margin-top:13px"><b>Location history</b><div id="locationHistory" class="muted" style="margin-top:8px">No location updates recorded yet.</div><button class="btn secondary full" onclick="clearLocationHistory()">Clear location history</button></div>
+<div class="card" style="margin-top:13px"><b>Location status</b><p class="muted">Use this to test GPS on a phone where Brago phone hwehwɛ is installed. It does not retrieve a missing phone's location.</p><button class="btn full" onclick="captureLastLocation()">Record current location now</button></div>
+<div class="notice">For a lost Android phone, use Google's official Find Hub service from another device. Do not approach an unsafe location yourself.</div>
+</section>
+<section id="alerts" class="page">
+<div class="section-title">Alerts & reminders</div><div class="card"><div class="list-item"><div>🛡️</div><div><b>Protect your account</b><p>Add a recovery email and keep your sign-in details private.</p></div></div><div class="list-item"><div>📱</div><div><b>Device registered</b><p>Your Samsung Galaxy S22 Ultra is listed in this demo account.</p></div></div><div class="list-item"><div>⚠️</div><div><b>Demo notification</b><p>Real-time security and lost-device alerts are not connected yet.</p></div></div></div>
+<div class="section-title">What to do if your phone is missing</div><div class="card"><div class="list-item"><div>1️⃣</div><div><b>Try calling your phone</b><p>Use another phone and listen for its ringtone.</p></div></div><div class="list-item"><div>2️⃣</div><div><b>Use the official device finder</b><p>Sign in to the device-finding service linked to your phone.</p></div></div><div class="list-item"><div>3️⃣</div><div><b>Secure your accounts</b><p>Contact your network provider if your SIM may be at risk.</p></div></div><div class="list-item"><div>4️⃣</div><div><b>Report theft when necessary</b><p>Keep your IMEI and proof of ownership available.</p></div></div></div>
+<div class="section-title">SIM and security activity</div><div class="card"><div id="activityFeed" class="muted">No activity recorded yet.</div><button class="btn secondary full" onclick="renderActivity()">Refresh activity</button></div>
+</section>
+<section id="settings" class="page">
+<div class="section-title">Supabase account</div><div class="card">
+<div class="muted" id="authStatus" aria-live="polite">Checking secure connection…</div>
+<div id="authForms">
+<div class="field"><label for="authName">Full name (for new accounts)</label><input id="authName" autocomplete="name" placeholder="Your full name"></div>
+<div class="field"><label for="authEmail">Email address</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label for="authPassword">Password (minimum 8 characters)</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" placeholder="Enter password"></div>
+<div class="actions"><button class="btn" onclick="signUpAccount()">Create account</button><button class="btn secondary" onclick="signInAccount()">Sign in</button></div>
+</div>
+<div id="signedInPanel" class="hidden"><div class="statline"><span>Signed in as</span><b class="value" id="signedInEmail"></b></div><button class="btn danger full" onclick="signOutAccount()">Sign out</button></div>
+<div class="notice">Use your own account. Your records are protected by Supabase row-level security. Never share your password or secret/service-role keys.</div>
+</div>
+<div class="section-title">Settings & privacy</div><div class="card"><div class="list-item"><div>👤</div><div><b>Account</b><p>Local demo profile — no account sign-in yet.</p></div></div><div class="list-item"><div>🔐</div><div><b>Privacy first</b><p>Your entries stay in this browser on this device in this prototype.</p></div></div><div class="list-item"><div>🔔</div><div><b>Notifications</b><p>Push notifications will require app permissions and backend setup.</p></div></div></div>
+<div class="section-title">Register a device</div><div class="card"><div class="field"><label>Device name</label><input id="settingName" placeholder="e.g. Samsung Galaxy S24"></div><div class="field"><label>Device label</label><input id="settingLabel" placeholder="e.g. Work phone"></div><button class="btn full" onclick="saveDevice()">Save device details</button></div>
+<div class="section-title">Trusted emergency contacts</div><div class="card">
+<div class="field"><label for="contactName">Contact name</label><input id="contactName" placeholder="Trusted person’s name"></div>
+<div class="field"><label for="contactPhone">Phone number</label><input id="contactPhone" type="tel" placeholder="e.g. +233…"></div>
+<button class="btn" onclick="addTrustedContact()">Add trusted contact</button>
+<div id="trustedContacts" style="margin-top:10px"></div>
+<div class="notice">Contacts are stored only in this browser in this prototype. No messages are sent automatically.</div>
+</div>
+<div class="section-title">Cloud recovery database</div><div class="card">
+<div class="statline"><span>Storage mode</span><b class="value" id="storageMode">Checking connection…</b></div>
+<div class="statline"><span>Secure cloud sync</span><b class="value" id="cloudSyncValue">Checking…</b></div>
+<p class="muted">Sign in above to use your secure cloud account. IMEI and location uploads happen only when you save or record them while signed in.</p>
+<button class="btn secondary full" onclick="showCloudRequirements()">View cloud setup requirements</button>
+</div>
+<div class="notice">This prototype is not connected to Supabase yet. Data is stored locally in your browser only.</div>
+</section>
+<section id="register" class="page">
+<div class="section-title">Register a device</div><div class="card"><p class="muted">Add a phone to your Brago phone hwehwɛ device list.</p><div class="field"><label>Device name</label><input id="newName" placeholder="e.g. Samsung Galaxy A55"></div><div class="field"><label>Device label</label><input id="newLabel" placeholder="e.g. Personal phone"></div><button class="btn full" onclick="registerDevice()">Add device</button><button class="btn secondary full" onclick="showPage('devices')">Cancel</button></div>
+</section>
+</main>
+</div>
+<nav class="nav"><div class="nav-inner">
+<button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Home</button>
+<button data-page="devices" onclick="showPage('devices')"><span>▣</span>Devices</button>
+<button data-page="map" onclick="showPage('map')"><span>⌖</span>Map</button>
+<button data-page="alerts" onclick="showPage('alerts')"><span>♧</span>Alerts</button>
+<button data-page="settings" onclick="showPage('settings')"><span>⚙</span>Settings</button>
+</div></nav><div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = 'https://tpchazrygxvwumwcmgqm.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_QOqwYzpE9hMiAhZLmj-EVQ_M3n-mZHH';
+let supabaseClient = null;
+let currentUser = null;
+let primaryCloudDeviceId = null;
+let cloudDevices = [];
+let deviceTotal=0;
+let supabaseReady=false;
+function setCloudStatus(message, connected=false){
+ const status=document.getElementById('appStatus'); if(status){status.textContent=connected?'● CLOUD READY':'● '+message.toUpperCase();}
+ const mode=document.getElementById('storageMode'); if(mode)mode.textContent=connected?'Supabase cloud':'Local browser + cloud sign-in';
+ const sync=document.getElementById('cloudSyncValue'); if(sync)sync.textContent=connected?'Connected':'Sign in required';
+}
+function updateAuthUI(){
+ const forms=document.getElementById('authForms'), panel=document.getElementById('signedInPanel');
+ const status=document.getElementById('authStatus');
+ if(currentUser){forms.classList.add('hidden');panel.classList.remove('hidden');document.getElementById('signedInEmail').textContent=currentUser.email||'Signed-in user';status.textContent='Your account is signed in. Cloud records are protected by your account.';setCloudStatus('cloud ready',true);}
+ else {forms.classList.remove('hidden');panel.classList.add('hidden');status.textContent='Create an account or sign in to sync your records securely.';setCloudStatus('sign in required',false);}
+}
+async function signUpAccount(){
+ if(!supabaseClient){toast('Secure service is not available. Check your internet connection.');return;}
+ const name=document.getElementById('authName').value.trim(), email=document.getElementById('authEmail').value.trim(), password=document.getElementById('authPassword').value;
+ if(!email||password.length<8){toast('Enter a valid email and a password of at least 8 characters.');return;}
+ const {data,error}=await supabaseClient.auth.signUp({email,password,options:{data:{full_name:name}}});
+ if(error){toast(error.message);return;}
+ if(data.session){currentUser=data.user;updateAuthUI();await loadCloudDevices();toast('Account created and signed in.');}
+ else {toast('Account created. Check your email to confirm, then sign in.');}
+}
+async function signInAccount(){
+ if(!supabaseClient){toast('Secure service is not available. Check your internet connection.');return;}
+ const email=document.getElementById('authEmail').value.trim(), password=document.getElementById('authPassword').value;
+ if(!email||!password){toast('Enter your email and password.');return;}
+ const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});
+ if(error){toast(error.message);return;}
+ currentUser=data.user;updateAuthUI();await loadCloudDevices();toast('Signed in successfully.');
+}
+async function signOutAccount(){if(!supabaseClient)return;const {error}=await supabaseClient.auth.signOut();if(error){toast(error.message);return;}currentUser=null;primaryCloudDeviceId=null;cloudDevices=[];updateAuthUI();toast('You have signed out.');}
+async function loadCloudDevices(){
+ if(!currentUser)return;
+ const {data,error}=await supabaseClient.from('devices').select('*').order('created_at',{ascending:true});
+ if(error){toast('Could not load cloud devices: '+error.message);return;}
+ cloudDevices=data||[];deviceTotal=cloudDevices.length;const count=document.getElementById('deviceCount');if(count)count.textContent=deviceTotal;
+ if(cloudDevices.length){primaryCloudDeviceId=cloudDevices[0].id;const d=cloudDevices[0];if(d.device_name){document.getElementById('deviceName').textContent=d.device_name;document.getElementById('homeDevice').textContent=d.device_name;}if(d.device_label)document.getElementById('deviceLabel').textContent=d.device_label;}
+ else {primaryCloudDeviceId=null;}
+}
+async function ensureCloudDevice(){
+ if(!currentUser)throw new Error('Please sign in before saving cloud records.');
+ if(primaryCloudDeviceId)return primaryCloudDeviceId;
+ const name=document.getElementById('deviceName')?.textContent?.trim()||'My phone';
+ const label=document.getElementById('deviceLabel')?.textContent?.trim()||'Primary phone';
+ const {data,error}=await supabaseClient.from('devices').insert({user_id:currentUser.id,device_name:name,device_label:label,manufacturer:'',model:'',operating_system:navigator.userAgent.includes('Android')?'Android':(navigator.userAgent.includes('iPhone')?'iOS':'Other')}).select('id').single();
+ if(error)throw error;primaryCloudDeviceId=data.id;cloudDevices.push({id:data.id,device_name:name,device_label:label});deviceTotal=cloudDevices.length;document.getElementById('deviceCount').textContent=deviceTotal;return data.id;
+}
+async function saveCloudDevice(name,label){
+ if(!currentUser)return false;
+ if(primaryCloudDeviceId){const {error}=await supabaseClient.from('devices').update({device_name:name,device_label:label,updated_at:new Date().toISOString()}).eq('id',primaryCloudDeviceId);if(error)throw error;}
+ else {const {data,error}=await supabaseClient.from('devices').insert({user_id:currentUser.id,device_name:name,device_label:label,operating_system:navigator.userAgent.includes('Android')?'Android':(navigator.userAgent.includes('iPhone')?'iOS':'Other')}).select('id').single();if(error)throw error;primaryCloudDeviceId=data.id;}
+ await loadCloudDevices();return true;
+}
+async function saveCloudIMEI(value){
+ if(!currentUser)return false;const deviceId=await ensureCloudDevice();
+ const {error}=await supabaseClient.from('device_imeis').insert({device_id:deviceId,imei:value,imei_type:'primary',verified:false});
+ if(error)throw error;return true;
+}
+async function saveCloudLocation(pos){
+ if(!currentUser)return false;const deviceId=await ensureCloudDevice();
+ const {error}=await supabaseClient.from('location_history').insert({device_id:deviceId,latitude:pos.coords.latitude,longitude:pos.coords.longitude,accuracy:pos.coords.accuracy,recorded_at:new Date().toISOString()});
+ if(error)throw error;return true;
+}
+async function initializeSupabase(){
+ try{
+  if(!window.supabase?.createClient){setCloudStatus('sdk unavailable',false);document.getElementById('authStatus').textContent='Could not load Supabase library. Check internet access and reload.';return;}
+  supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+  const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;
+  currentUser=data.session?.user||null;supabaseReady=true;updateAuthUI();
+  if(currentUser)await loadCloudDevices();
+  supabaseClient.auth.onAuthStateChange(async(_event,session)=>{currentUser=session?.user||null;updateAuthUI();if(currentUser)await loadCloudDevices();else{primaryCloudDeviceId=null;cloudDevices=[];}});
+ }catch(e){setCloudStatus('connection error',false);const status=document.getElementById('authStatus');if(status)status.textContent='Supabase connection error: '+e.message;}
+}
+function validIMEI(v){if(!/^\d{15}$/.test(v))return false;let sum=0;for(let i=0;i<15;i++){let n=Number(v[i]);if(i%2===1){n*=2;if(n>9)n-=9}sum+=n}return sum%10===0}
+async function saveIMEI(){const el=document.getElementById('imeiInput');const v=el.value.replace(/\D/g,'');if(!validIMEI(v)){toast('Enter a valid 15-digit IMEI number.');return}localStorage.setItem('phoneRescueIMEI',v);document.getElementById('imeiStatus').textContent='IMEI saved in this browser.';if(currentUser){try{await saveCloudIMEI(v);document.getElementById('imeiStatus').textContent='IMEI saved in this browser and your private cloud account.';toast('IMEI saved to your secure cloud account.');}catch(e){toast('Local save succeeded, cloud save failed: '+e.message);}}else{toast('IMEI saved locally. Sign in to save it to your cloud account.');}}
+function markMissing(){const v=localStorage.getItem('phoneRescueIMEI');if(!v){toast('Save and verify the IMEI first.');return}localStorage.setItem('phoneRescueMissing','yes');logActivity('Phone marked as missing');toast('Marked as missing. Contact your network operator and the police.');}
+function makeIMEIReport(){const v=localStorage.getItem('phoneRescueIMEI')||document.getElementById('imeiInput').value.replace(/\D/g,'');if(!validIMEI(v)){toast('Save a valid 15-digit IMEI before preparing a report.');return}const report=['BRAGO PHONE HWEHWƐ — IMEI RECOVERY REPORT','Device: Samsung Galaxy S22 Ultra','Model: SM-S22 Ultra','Color: Green','Storage: 256GB','IMEI: '+v,'IMEI source: Retail box label shown by owner','Ownership document: Owner reports that the purchase receipt is unavailable; retail box label is the current IMEI source.','Status: '+(localStorage.getItem('phoneRescueMissing')==='yes'?'Marked missing':'Registered'),'Prepared: '+new Date().toLocaleString(),'','This report records the IMEI supplied from the retail box label. It does not locate the device. Verify the IMEI against the purchase receipt and, if available, the phone purchase or carrier records. Contact your mobile network operator and local police/law-enforcement agency for assistance.'].join('\n');const blob=new Blob([report],{type:'text/plain'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Phone-Rescue-IMEI-Report.txt';a.click();URL.revokeObjectURL(url);}
+function refreshDeviceStatus(){
+ const battery=document.getElementById('batteryValue'),network=document.getElementById('networkValue'),checked=document.getElementById('statusChecked');
+ if(navigator.getBattery){navigator.getBattery().then(b=>{battery.textContent=Math.round(b.level*100)+'%'+(b.charging?' · Charging':'')}).catch(()=>battery.textContent='Unavailable')}else battery.textContent='Not supported by browser';
+ const c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+ network.textContent=navigator.onLine?(c?(c.effectiveType||'Online'):'Online'):'Offline';
+ checked.textContent=new Date().toLocaleString();
+}
+let trackingWatchId=null;
+function readLocationHistory(){try{return JSON.parse(localStorage.getItem('phoneRescueLocationHistory')||'[]')}catch(e){return []}}
+function recordLocation(pos){
+ const data={lat:pos.coords.latitude,lon:pos.coords.longitude,accuracy:pos.coords.accuracy,at:new Date().toISOString()};
+ localStorage.setItem('phoneRescueLastLocation',JSON.stringify(data));
+ if(currentUser){saveCloudLocation(pos).catch(e=>toast('Location saved locally; cloud sync failed: '+e.message));}
+ let history=readLocationHistory();
+ const previous=history[0];
+ // Avoid filling history with near-identical readings less than 20 seconds apart.
+ if(!previous || (Date.now()-new Date(previous.at).getTime())>20000 || Math.abs(previous.lat-data.lat)>0.00003 || Math.abs(previous.lon-data.lon)>0.00003){
+   history.unshift(data); history=history.slice(0,100);
+   localStorage.setItem('phoneRescueLocationHistory',JSON.stringify(history));
+ }
+ renderLastLocation(); renderLocationHistory();
+}
+function captureLastLocation(){
+ const out=document.getElementById('locationPermission');
+ if(!navigator.geolocation){out.textContent='This browser does not support location access.';return}
+ out.textContent='Requesting location permission…';
+ navigator.geolocation.getCurrentPosition(pos=>{recordLocation(pos);out.textContent='Location recorded on this phone.';},err=>{out.textContent=err.code===1?'Location permission was denied. Enable it in browser settings.':'Could not get location. Check GPS and try again.';},{enableHighAccuracy:true,timeout:20000,maximumAge:0});
+}
+function renderLastLocation(){
+ const raw=localStorage.getItem('phoneRescueLastLocation');if(!raw)return;
+ try{const d=JSON.parse(raw);document.getElementById('lastCoords').textContent=d.lat.toFixed(6)+', '+d.lon.toFixed(6)+' (±'+Math.round(d.accuracy)+'m)';document.getElementById('lastLocationTime').textContent=new Date(d.at).toLocaleString();}catch(e){}
+}
+function renderLocationHistory(){
+ const el=document.getElementById('locationHistory');if(!el)return;
+ const history=readLocationHistory();
+ const count=document.getElementById('locationCount');if(count)count.textContent=history.length;
+ if(!history.length){el.textContent='No location updates recorded yet.';return;}
+ el.innerHTML=history.slice(0,12).map((d,i)=>'<div class="statline"><span>'+new Date(d.at).toLocaleString()+'<br><small>'+d.lat.toFixed(5)+', '+d.lon.toFixed(5)+' · ±'+Math.round(d.accuracy)+'m</small></span><b class="value"><a style="color:#91c5ff" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat='+encodeURIComponent(d.lat)+'&mlon='+encodeURIComponent(d.lon)+'#map=17/'+encodeURIComponent(d.lat)+'/'+encodeURIComponent(d.lon)+'">View map ↗</a></b></div>').join('');
+}
+function toggleTracking(){
+ if(trackingWatchId!==null){navigator.geolocation.clearWatch(trackingWatchId);trackingWatchId=null;updateTrackingUI(false);toast('Tracking session stopped.');return;}
+ if(!navigator.geolocation){toast('Location is not supported by this browser.');return;}
+ const out=document.getElementById('locationPermission');out.textContent='Requesting permission to record location updates…';
+ trackingWatchId=navigator.geolocation.watchPosition(pos=>{recordLocation(pos);out.textContent='Tracking updates are being recorded on this phone.';},err=>{out.textContent=err.code===1?'Location permission denied.':'Location update unavailable. Check GPS and connection.';if(err.code===1){if(trackingWatchId!==null)navigator.geolocation.clearWatch(trackingWatchId);trackingWatchId=null;updateTrackingUI(false);}}, {enableHighAccuracy:true,maximumAge:10000,timeout:25000});
+ updateTrackingUI(true);toast('Tracking session started on this phone.');
+}
+function updateTrackingUI(active){
+ const state=document.getElementById('trackingState'),button=document.getElementById('trackingButton');
+ if(state)state.textContent=active?'Running on this phone':'Stopped';
+ if(button)button.textContent=active?'Stop tracking':'Start tracking on this phone';
+}
+function exportLocationHistory(){
+ const history=readLocationHistory();if(!history.length){toast('There is no location history to export.');return;}
+ const report=['BRAGO PHONE HWEHWƐ — LOCATION HISTORY','Exported: '+new Date().toLocaleString(),'','This file contains locations recorded by the phone running Brago phone hwehwɛ. It is not a live or remote tracking report.','',...history.map((d,i)=>(i+1)+'. '+new Date(d.at).toLocaleString()+' | '+d.lat+', '+d.lon+' | accuracy ±'+Math.round(d.accuracy)+'m')].join('\n');
+ const blob=new Blob([report],{type:'text/plain'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Phone-Rescue-Location-History.txt';a.click();URL.revokeObjectURL(url);
+}
+function clearLocationHistory(){
+ if(!confirm('Clear all location history saved in this browser?'))return;
+ localStorage.removeItem('phoneRescueLocationHistory');localStorage.removeItem('phoneRescueLastLocation');
+ document.getElementById('lastCoords').textContent='Not recorded';document.getElementById('lastLocationTime').textContent='Not recorded';renderLocationHistory();toast('Location history cleared.');
+}
+function requestRemoteLock(){const msg='Remote lock cannot be executed by this prototype. Use Google Find Hub / your manufacturer’s official service, or an enrolled device-management administrator.';localStorage.setItem('phoneRescueLockRequest',new Date().toISOString());toast('Lock request guidance opened. This app has not locked the phone.');alert(msg)}
+function openOfficialFinder(){window.open('https://www.google.com/android/find/','_blank','noopener')}
+function saveSimNote(){const v=document.getElementById('simNote').value.trim();if(!v){toast('Enter a SIM activity note first.');return}const item={note:v,at:new Date().toISOString()};localStorage.setItem('phoneRescueSimNote',JSON.stringify(item));document.getElementById('simStatus').textContent='Saved: '+v+' · '+new Date(item.at).toLocaleString();logActivity('SIM activity note saved: '+v);toast('SIM activity note saved locally.')}
+function logActivity(message){let a=[];try{a=JSON.parse(localStorage.getItem('phoneRescueActivity')||'[]')}catch(e){}a.unshift({message,at:new Date().toISOString()});localStorage.setItem('phoneRescueActivity',JSON.stringify(a.slice(0,20)));renderActivity()}
+function renderActivity(){const el=document.getElementById('activityFeed');if(!el)return;let a=[];try{a=JSON.parse(localStorage.getItem('phoneRescueActivity')||'[]')}catch(e){}el.innerHTML=a.length?a.map(x=>'<div class="statline"><span>'+escapeHtml(x.message)+'</span><b class="value">'+new Date(x.at).toLocaleString()+'</b></div>').join(''):'No activity recorded yet.'}
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addTrustedContact(){const name=document.getElementById('contactName').value.trim(),phone=document.getElementById('contactPhone').value.trim();if(!name||!phone){toast('Enter both contact name and phone number.');return}let a=[];try{a=JSON.parse(localStorage.getItem('phoneRescueContacts')||'[]')}catch(e){}a.push({name,phone});localStorage.setItem('phoneRescueContacts',JSON.stringify(a));document.getElementById('contactName').value='';document.getElementById('contactPhone').value='';renderTrustedContacts();toast('Trusted contact saved on this device.')}
+function renderTrustedContacts(){const el=document.getElementById('trustedContacts');if(!el)return;let a=[];try{a=JSON.parse(localStorage.getItem('phoneRescueContacts')||'[]')}catch(e){}el.innerHTML=a.length?a.map((x,i)=>'<div class="contact-card"><b>'+escapeHtml(x.name)+'</b><div class="muted">'+escapeHtml(x.phone)+'</div><button class="btn secondary" style="margin-top:7px;padding:7px 10px" onclick="removeTrustedContact('+i+')">Remove</button></div>').join(''):'<div class="muted">No trusted contacts added.</div>'}
+function removeTrustedContact(i){let a=JSON.parse(localStorage.getItem('phoneRescueContacts')||'[]');a.splice(i,1);localStorage.setItem('phoneRescueContacts',JSON.stringify(a));renderTrustedContacts()}
+function showCloudRequirements(){alert('Supabase is configured for this app. Create an account or sign in in Settings. Device registration, saved IMEI records and location captures can then sync to your private cloud account. Background or remote tracking is not provided by this browser app.')}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
+async function saveDevice(){const n=document.getElementById('settingName').value.trim();const l=document.getElementById('settingLabel').value.trim();if(!n){toast('Enter a device name first.');return}document.getElementById('deviceName').textContent=n;document.getElementById('homeDevice').textContent=n;document.getElementById('deviceLabel').textContent=l||'My device';if(currentUser){try{await saveCloudDevice(n,l||'My device');toast('Device details saved to your cloud account.');}catch(e){toast('Saved on this device; cloud save failed: '+e.message);}}else toast('Device details saved locally. Sign in to sync to cloud.')}
+document.addEventListener('DOMContentLoaded',()=>{initializeSupabase();const saved=localStorage.getItem('phoneRescueIMEI');if(saved){document.getElementById('imeiInput').value=saved;document.getElementById('imeiStatus').textContent='IMEI saved in this browser.'}else{document.getElementById('imeiStatus').textContent='IMEI read from the Samsung retail box label. Compare with your purchase receipt, then tap Save IMEI.'}const note=localStorage.getItem('phoneRescueSimNote');if(note){try{const n=JSON.parse(note);document.getElementById('simStatus').textContent='Saved: '+n.note+' · '+new Date(n.at).toLocaleString()}catch(e){}}renderLastLocation();renderLocationHistory();renderTrustedContacts();renderActivity();refreshDeviceStatus();window.addEventListener('online',refreshDeviceStatus);window.addEventListener('offline',refreshDeviceStatus)});
+async function registerDevice(){
+ const nameInput=document.getElementById('newName'), labelInput=document.getElementById('newLabel');
+ const n=nameInput.value.trim(), l=labelInput.value.trim()||'My device';
+ if(!n){toast('Enter the phone name first.');nameInput.focus();return;}
+ if(!supabaseClient){toast('Supabase is not connected. Check your internet connection and reload the app.');return;}
+ try{
+  // Refresh the session in case the page has just been reopened.
+  const {data:sessionData,error:sessionError}=await supabaseClient.auth.getSession();
+  if(sessionError)throw sessionError;
+  currentUser=sessionData.session?.user||currentUser;
+  if(!currentUser){toast('Please create an account or sign in under Settings before registering a phone.');showPage('settings');return;}
+  const os=/Android/i.test(navigator.userAgent)?'Android':(/iPhone|iPad|iPod/i.test(navigator.userAgent)?'iOS':'Other');
+  const {data,error}=await supabaseClient.from('devices').insert({user_id:currentUser.id,device_name:n,device_label:l,operating_system:os}).select('id,device_name,device_label,created_at').single();
+  if(error)throw error;
+  await loadCloudDevices();
+  nameInput.value='';labelInput.value='';
+  toast(n+' successfully registered to your Brago phone hwehwɛ account.');
+  showPage('devices');
+ }catch(e){
+  console.error('Phone registration failed:',e);
+  toast('Phone registration failed: '+(e.message||'Unknown error'));
+ }
+}
+</script>
+</body></html>
